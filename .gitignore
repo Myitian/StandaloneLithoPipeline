@@ -1,0 +1,140 @@
+# =====================================
+# Python
+# =====================================
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# =====================================
+# Virtual Environments
+# =====================================
+
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# =====================================
+# IDE / Editor
+# =====================================
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# =====================================
+# Testing / Coverage
+# =====================================
+
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+test-results.xml
+
+# =====================================
+# Type Checking / Linting
+# =====================================
+
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+
+# =====================================
+# Jupyter Notebook
+# =====================================
+
+.ipynb_checkpoints/
+
+# =====================================
+# Logs / Temporary Files
+# =====================================
+
+*.log
+*.tmp
+*.bak
+*.swp
+*.pid
+
+# =====================================
+# Environment Variables / Secrets
+# =====================================
+
+.env
+.env.*
+!.env.example
+
+# =====================================
+# OS Generated Files
+# =====================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =====================================
+# Application Data
+# =====================================
+
+*.sqlite3
+*.db
+
+# =====================================
+# Build / Cache
+# =====================================
+
+.cache/
+.pybuild/

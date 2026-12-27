@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440" font-family="Source Han Mono" font-size="54" fill="#FFF" stroke="none">
+  <rect width="100%" height="100%" fill="#000" />
+  <text x="2100" y="60" text-anchor="start" dominant-baseline="central">目标图形</text>
+  <rect x="2080" y="120" width="480" height="360" fill="#F00" />
+  <text x="2100" y="540" text-anchor="start" dominant-baseline="central">掩膜版图形</text>
+  <rect x="2080" y="600" width="480" height="360" fill="#0F0" />
+  <text x="2100" y="1020" text-anchor="start" dominant-baseline="central">空间像(光强分布)</text>
+  <rect x="2080" y="1080" width="480" height="360" fill="#00F" />
+  <text x="50" y="40" text-anchor="start" dominant-baseline="central" writing-mode="tb">光刻胶轮廓</text>
+  <rect x="100" y="0" width="1920" height="1440" fill="#FF0" />
+  <text x="50" y="1400" text-anchor="end" dominant-baseline="central" writing-mode="tb">0000</text>
+</svg>
